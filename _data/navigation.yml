@@ -24,7 +24,7 @@ main:
     url: /blog/
     
   - title: "CV"
-    url: /files/CV-JunGu-latest.pdf
+    url: https://imgbed.kyuinkoo.top/CV-en-latest.pdf
     
   # - title: "CV"
   #   url: /cv-json/
