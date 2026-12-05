@@ -92,7 +92,16 @@ I received my B.S. in atmospheric science from USTC in June 2020.
 
 <div class="news-container">
   <div class="news-item">
-    <span class="news-badge new">Dec 2025</span>
+    <span class="news-badge new">Sep 2026</span>
+    <span class="news-content">
+    My <bold>fifth</bold> first-authored paper, which investigates 
+    discontinuities in ERA5 data assimilation windows, 
+    has been published. Read the 
+    <a href="https://doi.org/10.1088/1748-9326/ae9d97">article</a>.
+</span>
+  </div>
+  <div class="news-item">
+    <span class="news-badge">Dec 2025</span>
     <span class="news-content">I joined the <a href="http://yuanjiacan.com/">Climate Impact Team</a> as a postdoctoral researcher in Fudan University.</span>
   </div>
   <div class="news-item">
