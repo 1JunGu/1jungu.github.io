@@ -1,0 +1,3 @@
+# City centres [latitude, longitude]. Add known cities here to avoid network lookups.
+# Nanjing: https://www.geonames.org/1799962
+"Nanjing, China": [32.06167, 118.77778]
