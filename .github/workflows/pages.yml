@@ -16,10 +16,16 @@ jobs:
     permissions:
       contents: read
       pages: read
+    env:
+      BUNDLE_GEMFILE: .github/Gemfile
     outputs:
       source: ${{ steps.pages.outputs.source }}
     steps:
       - uses: actions/checkout@v7.0.1
+        env:
+          GIT_CONFIG_COUNT: 1
+          GIT_CONFIG_KEY_0: init.defaultBranch
+          GIT_CONFIG_VALUE_0: master
         with:
           persist-credentials: false
 
@@ -40,6 +46,8 @@ jobs:
       - name: Build with Jekyll
         env:
           JEKYLL_ENV: production
+          JEKYLL_GITHUB_TOKEN: ${{ github.token }}
+          PAGES_REPO_NWO: ${{ github.repository }}
         run: bundle exec jekyll build --strict_front_matter
 
       - name: Verify site and talk map
@@ -49,6 +57,9 @@ jobs:
           test -s _site/talks/index.html
           test -s _site/talkmap/map.html
           node --check _site/talkmap/org-locations.js
+          if grep -qs '^location: .' _talks/*.md; then
+            grep -Fq 'addressPoints.push(' _site/talkmap/org-locations.js
+          fi
 
       - uses: actions/upload-pages-artifact@v5.0.1
 

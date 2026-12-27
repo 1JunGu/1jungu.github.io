@@ -1,0 +1,4 @@
+# Add Octokit's retry middleware only to the custom Pages build.
+# The built-in Pages builder checks the root Gemfile against its fixed bundle.
+eval_gemfile '../Gemfile'
+gem 'faraday-retry', '~> 2.0'
